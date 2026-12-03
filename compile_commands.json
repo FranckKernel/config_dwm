@@ -1,0 +1,83 @@
+[
+  {
+    "file": "src/drw.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Iconfig",
+      "-Isrc",
+      "-c",
+      "-std=c99",
+      "-pedantic",
+      "-Wall",
+      "-Wno-deprecated-declarations",
+      "-Os",
+      "-Isrc",
+      "-I/usr/X11R6/include",
+      "-I/usr/include/freetype2",
+      "-D_DEFAULT_SOURCE",
+      "-D_BSD_SOURCE",
+      "-D_XOPEN_SOURCE=700L",
+      "-DVERSION=\"6.8\"",
+      "-DXINERAMA",
+      "-o",
+      "build/drw.o",
+      "src/drw.c"
+    ],
+    "directory": "/home/francois/.config/dwm",
+    "output": "build/drw.o"
+  },
+  {
+    "file": "src/dwm.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Iconfig",
+      "-Isrc",
+      "-c",
+      "-std=c99",
+      "-pedantic",
+      "-Wall",
+      "-Wno-deprecated-declarations",
+      "-Os",
+      "-Isrc",
+      "-I/usr/X11R6/include",
+      "-I/usr/include/freetype2",
+      "-D_DEFAULT_SOURCE",
+      "-D_BSD_SOURCE",
+      "-D_XOPEN_SOURCE=700L",
+      "-DVERSION=\"6.8\"",
+      "-DXINERAMA",
+      "-o",
+      "build/dwm.o",
+      "src/dwm.c"
+    ],
+    "directory": "/home/francois/.config/dwm",
+    "output": "build/dwm.o"
+  },
+  {
+    "file": "src/util.c",
+    "arguments": [
+      "/usr/bin/cc",
+      "-Iconfig",
+      "-Isrc",
+      "-c",
+      "-std=c99",
+      "-pedantic",
+      "-Wall",
+      "-Wno-deprecated-declarations",
+      "-Os",
+      "-Isrc",
+      "-I/usr/X11R6/include",
+      "-I/usr/include/freetype2",
+      "-D_DEFAULT_SOURCE",
+      "-D_BSD_SOURCE",
+      "-D_XOPEN_SOURCE=700L",
+      "-DVERSION=\"6.8\"",
+      "-DXINERAMA",
+      "-o",
+      "build/util.o",
+      "src/util.c"
+    ],
+    "directory": "/home/francois/.config/dwm",
+    "output": "build/util.o"
+  }
+]
